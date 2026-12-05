@@ -1,3 +1,4 @@
+using EirLog.Infrastructure;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -20,6 +21,8 @@ builder.Services.AddCors(options =>
               .AllowAnyMethod());
 });
 
+var connectionString = builder.Configuration.GetConnectionString("EirLogDbLocal");
+builder.Services.AddInfrastructure(connectionString);
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
