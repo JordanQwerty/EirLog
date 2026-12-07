@@ -1,9 +1,10 @@
+using EirLog.Application.Db;
 using EirLog.Domain.Tickets;
 using Microsoft.EntityFrameworkCore;
 
 namespace EirLog.Infrastructure.Data;
 
-public class EirLogDbContext : DbContext
+public class EirLogDbContext : DbContext, IEirLogDbContext
 {
     public DbSet<MaintenanceTicket> MaintenanceTickets { get; set; }
     public DbSet<TicketEvent> TicketEvents { get; set; }
