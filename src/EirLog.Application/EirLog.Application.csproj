@@ -2,6 +2,11 @@
 
   <ItemGroup>
     <ProjectReference Include="..\EirLog.Domain\EirLog.Domain.csproj" />
+    <ProjectReference Include="..\EirLog.Shared\EirLog.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.15" />
   </ItemGroup>
 
   <PropertyGroup>
