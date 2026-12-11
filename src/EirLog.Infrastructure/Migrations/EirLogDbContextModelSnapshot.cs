@@ -92,7 +92,7 @@ namespace EirLog.Infrastructure.Migrations
                     b.HasOne("EirLog.Domain.Tickets.MaintenanceTicket", null)
                         .WithMany("Events")
                         .HasForeignKey("TicketId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
                 });
 

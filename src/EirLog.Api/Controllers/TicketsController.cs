@@ -15,7 +15,7 @@ public class TicketsController : ControllerBase
         _ticketService = ticketService;
     }
 
-    
+  
     [HttpGet("api/tenancies/{tenancyId:int}/tickets")]
     public async Task<ActionResult<List<TicketDetailsDto>>> GetTickets(int tenancyId)
     {
